@@ -4,6 +4,12 @@ This is how to create a new WPILib project that
 * Is stored in a Git Repository
 * can be pulled/pushed in Git
 * Is in github.com/frc6995
+# Requirements
+Make sure:
+ 1. The JDK is installed
+ 2. The team number is set properly in WPILib preferences
+ 3. You have the most recent FRC Update Suite installed
+ 4. You can typoe
 # Steps
 1. Create empty git repository on Github.
 * Create a README.md
