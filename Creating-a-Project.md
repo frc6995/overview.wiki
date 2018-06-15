@@ -8,4 +8,12 @@ This is how to create a new WPILib project that
 1. Create empty git repository on Github.
 * Create a README.md
 * Create a license file.
-2. Clone repo locally 
+2. Clone repo locally in Eclipse
+
+3. Generate a new project in RobotBuilder
+3.1 Make sure to set the project name and team number correctly.
+3.2 Note that for FRC 2019 the Java package structure has changed and RobotBuilder is outdated, so uncheck the "Use Default Java Package" checkbox and change the "Java Package" property to "org.usfirst.frc.team{team#}"
+3.3 Save project in the local file path of the cloned repository. It should be located on Windows at C:\Users\{user}\git\{repoName} where {user} is your username and {repoName} is the name of the cloned repository.
+3.4 Change the "Eclipse Workspace" property to "Use path relative to the RobotBuilder save file"; it should automatically change to .\
+3.5 Click "Java" to export it to the Git repository.
+4.In Eclipse, do Run as > WPILib Java Deploy. It should build. 
