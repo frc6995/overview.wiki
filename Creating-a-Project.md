@@ -23,5 +23,5 @@ This is how to create a new WPILib project that
 3.5 Click "Java" to export it to the Git repository.
 
 4. In Eclipse, click File > Open Projects from File System. In the wizard, click directory and choose the file path of the repository and click OK. It should find a project with your robot name. Select that and click Finish.
-
-5. In Eclipse, make sure you are focused on Robot.java and click Run > Run as > WPILib Java Deploy. It should build. 
+5. Make sure you have the JDK.
+6. In Eclipse, make sure you are focused on Robot.java and click Run > Run as > WPILib Java Deploy. It should build. 
