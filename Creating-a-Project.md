@@ -22,11 +22,13 @@ Make sure:
 
 3.2 Note that for FRC 2019 the Java package structure has changed and RobotBuilder is outdated, so uncheck the "Use Default Java Package" checkbox and change the "Java Package" property to "org.usfirst.frc.team{team#}"
 
-3.3 Save project in the local file path of the cloned repository. It should be located on Windows at C:\Users\{user}\git\{repoName} where {user} is your username and {repoName} is the name of the cloned repository.
+3.3 Add a subsystem named "Drivebase" to the subsytems folder of the robot tree. This is to ensure the subsystems folder gets created and the references to it do not return null.
 
-3.4 Change the "Eclipse Workspace" property to "Use path relative to the RobotBuilder save file"; it should automatically change to .\
+3.4 Save project in the local file path of the cloned repository. It should be located on Windows at C:\Users\{user}\git\{repoName} where {user} is your username and {repoName} is the name of the cloned repository.
 
-3.5 Click "Java" to export it to the Git repository.
+3.5 Change the "Eclipse Workspace" property to "Use path relative to the RobotBuilder save file"; it should automatically change to .\
+
+3.6 Click "Java" to export it to the Git repository.
 
 4. In Eclipse, click File > Open Projects from File System. In the wizard, click directory and choose the file path of the repository and click OK. It should find a project with your robot name. Select that and click Finish.
 5. Make sure you have the JDK.
